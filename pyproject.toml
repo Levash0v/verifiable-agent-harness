@@ -1,0 +1,14 @@
+[project]
+name = "hermes-agent-memory-skills-harness"
+version = "0.1.0"
+description = "Repo-local harness templates for agent memory hygiene and skill promotion"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "MaximVL"}]
+
+[project.scripts]
+agent-harness = "agent_harness.main:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

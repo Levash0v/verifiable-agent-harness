@@ -1,0 +1,17 @@
+{
+  "schema_version": "agent-harness/v1",
+  "project": "example-project",
+  "source_of_truth": "repo-local harness artifacts; issue tracker handles ownership/status discussion",
+  "features": [
+    {
+      "id": "example-feature",
+      "title": "Replace this with the first real feature",
+      "priority": "high",
+      "status": "todo",
+      "passes": false,
+      "verification": [
+        "python .agent-harness/validate_feature_list.py"
+      ]
+    }
+  ]
+}

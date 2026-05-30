@@ -1,0 +1,19 @@
+.env
+*.env
+*.pem
+*.key
+*.sqlite
+*.db
+*.log
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+node_modules/
+.DS_Store
+
+# Local/private publication artifacts not included in the public repo
+docs/assets/architecture-diagram.svg
+templates/session-handoff.md
